@@ -1,16 +1,17 @@
-## Hi there 👋
+![banner](banner_terminal.png)
 
-<!--
-**lytic11-web/lytic11-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Александр — Python-разработчик
 
-Here are some ideas to get you started:
+Backend: Django · Flask · FastAPI · PostgreSQL · pytest · GitHub Actions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+
+| Проект | Стек |
+|---|---|
+| [Менеджер задач](https://github.com/lytic11-web/python-project-52) | Django, PostgreSQL, pytest, CI, SonarCloud |
+| [Анализатор страниц](https://github.com/lytic11-web/python-project-83) | Flask, PostgreSQL, BeautifulSoup, Gunicorn |
+| [Booking Calendar](https://github.com/lytic11-web/python-project-387) | FastAPI, SQLAlchemy, Playwright, Docker, AI-assisted |
+| [gendiff](https://github.com/lytic11-web/python-project-50) | CLI, JSON/YAML, pytest |
+| [Brain Games](https://github.com/lytic11-web/python-project-49) | CLI, пакет, uv, ruff |
+
+Демо развёрнутых приложений — в README соответствующих репозиториев.
